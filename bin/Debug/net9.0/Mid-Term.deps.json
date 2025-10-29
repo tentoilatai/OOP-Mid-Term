@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "Mid-Term/1.0.0": {
+        "runtime": {
+          "Mid-Term.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Mid-Term/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

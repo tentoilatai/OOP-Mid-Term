@@ -1,0 +1,14 @@
+D:\ctdlgt\Mid-Term\bin\Debug\net9.0\Mid-Term.exe
+D:\ctdlgt\Mid-Term\bin\Debug\net9.0\Mid-Term.deps.json
+D:\ctdlgt\Mid-Term\bin\Debug\net9.0\Mid-Term.runtimeconfig.json
+D:\ctdlgt\Mid-Term\bin\Debug\net9.0\Mid-Term.dll
+D:\ctdlgt\Mid-Term\bin\Debug\net9.0\Mid-Term.pdb
+D:\ctdlgt\Mid-Term\obj\Debug\net9.0\Mid-Term.GeneratedMSBuildEditorConfig.editorconfig
+D:\ctdlgt\Mid-Term\obj\Debug\net9.0\Mid-Term.AssemblyInfoInputs.cache
+D:\ctdlgt\Mid-Term\obj\Debug\net9.0\Mid-Term.AssemblyInfo.cs
+D:\ctdlgt\Mid-Term\obj\Debug\net9.0\Mid-Term.csproj.CoreCompileInputs.cache
+D:\ctdlgt\Mid-Term\obj\Debug\net9.0\Mid-Term.dll
+D:\ctdlgt\Mid-Term\obj\Debug\net9.0\refint\Mid-Term.dll
+D:\ctdlgt\Mid-Term\obj\Debug\net9.0\Mid-Term.pdb
+D:\ctdlgt\Mid-Term\obj\Debug\net9.0\Mid-Term.genruntimeconfig.cache
+D:\ctdlgt\Mid-Term\obj\Debug\net9.0\ref\Mid-Term.dll
